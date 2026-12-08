@@ -1,16 +1,50 @@
-## Hi there 👋
 
-<!--
-**Jari2025/jari2025** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hoi, ik ben Jari Heij! 👋
 
-Here are some ideas to get you started:
+### Creative Software Developer in opleiding
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Ik ben Jari, een Creative Software Developer student aan het Grafisch Lyceum Rotterdam. Ik houd me graag bezig met softwareontwikkeling en vind het leuk om nieuwe technieken te leren en mijn programmeervaardigheden verder te ontwikkelen.
+
+Tijdens mijn opleiding heb ik ervaring opgedaan met zowel front-end als back-end development. Ik werk graag met verschillende programmeertalen, frameworks en databases.
+
+## 💻 Vaardigheden & Technologieën
+
+**Front-end**
+- HTML
+- CSS
+- SCSS
+- JavaScript
+- React
+
+**Back-end**
+- PHP
+
+**Databases**
+- SQLite
+- MongoDB
+- phpMyAdmin
+
+## 🎓 Opleiding
+
+**Grafisch Lyceum Rotterdam**  
+Creative Software Developer | September 2024 – Heden
+
+Tijdens mijn opleiding werk ik aan verschillende projecten waarbij ik ervaring opdoe met programmeertalen, frameworks en databases. Hierbij maak ik onder andere gebruik van HTML, CSS, JavaScript, PHP en React.
+
+**Comenius College Capelle**  
+Mediavormgeving & ICT | September 2020 – Juni 2024
+
+## 🚀 Stage
+
+**DigiwerkplaatsLabIT**  
+Stagiair Software Developer | Oktober 2026 – Februari 2027
+
+## 🌍 Talen
+- Nederlands
+- Engels
+
+## 🔗 Vind mij online
+
+- [GitHub](#)
+- [LinkedIn](#)
+- [Portfolio](#)
