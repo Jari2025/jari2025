@@ -45,6 +45,5 @@ Stagiair Software Developer | Oktober 2026 – Februari 2027
 
 ## 🔗 Vind mij online
 
-- [GitHub](#)
-- [LinkedIn](#)
-- [Portfolio](#)
+- [LinkedIn](https://www.linkedin.com/in/jari-heij-07113438a/)
+- [Portfolio] (https://jari-portfolio-website.vercel.app/)))
